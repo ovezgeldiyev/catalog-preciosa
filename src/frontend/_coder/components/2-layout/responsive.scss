@@ -1,0 +1,137 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include intro-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include intro-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include intro-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  .main {
+    padding-top: 170px;
+  }
+  @include intro-xlg-xxlg;
+  @include header-xlg-xxlg;
+  @include overview-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  @include header-lg-xlg;
+  @include header-lg-xlg;
+  @include intro-lg-xlg;
+  @include detail-lg-xlg;
+  @include overview-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h2 {
+    font-size: 35px;
+  }
+  p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .colors {
+    &__row {
+      max-width: 350px;
+      margin: 0 auto;
+    }
+  }
+  .mix-text {
+    font-size: 15px;
+  }
+  @include intro-md-lg;
+  @include overview-md-lg;
+  @include footer-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  .main {
+    padding-top: 188px;
+  }
+  @include header-sm-md;
+  @include intro-sm-md;
+  @include detail-sm-md;
+  @include overview-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  .drop {
+    &__inner {
+      &-col {
+        width: calc(50% - 6px);
+        &:last-child {
+          display: none;
+        }
+      }
+      a {
+        font-size: 13px;
+        line-height: 20px;
+      }
+    }
+  }
+  @include intro-sm-md-extra;
+  @include detail-sm-md-extra;
+  @include overview-sm-md-extra;
+  @include footer-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h2 {
+    font-size: 32px;
+  }
+  .lang {
+    p {
+      margin-left: 6px;
+      font-size: 13px;
+      line-height: 28px;
+      letter-spacing: -0.1px;
+    }
+  }
+
+  @include intro-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  .colors {
+    &__row {
+      max-width: unset;
+      margin: 0 auto;
+    }
+  }
+  @include intro-xxsm-xsm;
+}
+// 380px
+@include xxxsm-xxsm {
+  .mix-text {
+    font-size: 12px;
+    padding-top: calc(50% - 10px);
+  }
+  @include footer-xxxsm-xxsm;
+}
+// 310px
+@include xxxxsm-xxxsm {
+  .mix-text {
+    font-size: 8px;
+    padding-top: calc(50% - 10px);
+  }
+  @include footer-xxxsm-xxsm;
+}

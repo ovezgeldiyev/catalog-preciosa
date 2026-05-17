@@ -1,0 +1,86 @@
+-
+  dir: ferrero
+  show: '1'
+  date: 26.04.2023
+  thumb_photo: null
+  photo_px: null
+  thumb_px: null
+  count_photos: 16
+  category_id: '5'
+  name_cs: Ferrero
+  description_cs: ''
+  name_en: ''
+  description_en: ''
+  name_sk: ''
+  description_sk: ''
+  name_de: ''
+  description_de: ''
+  prefix: ferrero
+-
+  dir: test
+  show: null
+  date: 26.04.2023
+  thumb_photo: null
+  photo_px: null
+  thumb_px: null
+  count_photos: 1
+  category_id: ''
+  name_cs: 'Testovací galerie'
+  description_cs: ''
+  name_en: ''
+  description_en: ''
+  name_sk: ''
+  description_sk: ''
+  prefix: testovaci-galerie
+  name_de: ''
+  description_de: ''
+-
+  dir: petrovo-galerie
+  show: '1'
+  date: 26.09.2023
+  prefix: petrovo-galerie
+  thumb_photo: '1'
+  photo_px: null
+  thumb_px: null
+  count_photos: 0
+  category_id: '5'
+  name_cs: 'petrovo Galerie'
+  description_cs: popis
+  name_en: ''
+  description_en: ''
+  name_de: ''
+  description_de: ''
+-
+  dir: plzensky-prazdroj
+  show: '1'
+  date: 25.04.2023
+  thumb_photo: null
+  photo_px: null
+  thumb_px: null
+  count_photos: 11
+  category_id: ''
+  name_cs: 'Plzeňský prazdroj'
+  description_cs: ''
+  name_en: ''
+  description_en: ''
+  name_sk: ''
+  description_sk: ''
+  prefix: plzensky-prazdroj
+  name_de: ''
+  description_de: ''
+-
+  dir: example
+  show: '1'
+  date: 01.02.2014
+  photo_px: null
+  thumb_px: null
+  count_photos: 9
+  category_id: ''
+  name_cs: 'example gallery'
+  description_cs: description
+  name_en: ''
+  description_en: ''
+  thumb_photo: null
+  prefix: example-gallery
+  name_de: ''
+  description_de: ''

@@ -1,0 +1,29 @@
+@font-face {
+  font-family: 'LyonTextRegular';
+  src: url(/fonts/LyonText/LyonText-Regular.eot);
+  src: url(/fonts/LyonText/LyonText-Regular.ttf) format("truetype"),url(/fonts/LyonText/LyonText-Regular.eot) format("embedded-opentype")
+}
+
+@font-face {
+  font-family: 'LyonTextRegularItalic';
+  src: url(/fonts/LyonText/LyonText-RegularItalic.eot);
+  src: url(/fonts/LyonText/LyonText-RegularItalic.ttf) format("truetype"),url(/fonts/LyonText/LyonText-RegularItalic.eot) format("embedded-opentype")
+}
+
+@font-face {
+  font-family: 'LyonTextSemibold';
+  src: url(/fonts/LyonText/LyonText-Semibold.eot);
+  src: url(/fonts/LyonText/LyonText-Semibold.ttf) format("truetype"),url(/fonts/LyonText/LyonText-Semibold.eot) format("embedded-opentype")
+}
+
+@font-face {
+  font-family: 'SharpSansDisplayNo2Bold';
+  src: url(/fonts/SharpSansDisplayNo2/SharpSansDisplayNo2-Bold.eot);
+  src: url(/fonts/SharpSansDisplayNo2/SharpSansDisplayNo2-Bold.ttf) format("truetype"),url(/fonts/SharpSansDisplayNo2/SharpSansDisplayNo2-Bold.eot) format("embedded-opentype")
+}
+
+@font-face {
+  font-family: 'SharpSansDisplayNo2Medium';
+  src: url(/fonts/SharpSansDisplayNo2/SharpSansDisplayNo2-Medium.eot);
+  src: url(/fonts/SharpSansDisplayNo2/SharpSansDisplayNo2-Medium.ttf) format("truetype"),url(/fonts/SharpSansDisplayNo2/SharpSansDisplayNo2-Medium.eot) format("embedded-opentype")
+}

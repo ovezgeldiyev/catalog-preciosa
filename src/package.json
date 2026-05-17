@@ -1,0 +1,34 @@
+{
+    "name": "petrovo-cms",
+    "type": "module",
+    "private": true,
+    "version": "0.0.3",
+    "scripts": {
+        "dev-backend": "vite --config vite.config.backend.js",
+        "build-backend": "vite build --config vite.config.backend.js",
+        "dev-frontend": "vite --config vite.config.frontend.js",
+        "build-frontend": "vite build --config vite.config.frontend.js",
+        "css:prod": "sass frontend/_coder/main.scss frontend/_coder/main.css --style=compressed --no-source-map && cp frontend/_coder/main.css ../public/css/",
+        "css:dev": "sass frontend/_coder/main.scss frontend/_coder/main.dev.css --style=expanded --source-map && cp frontend/_coder/main.dev.* ../public/css/",
+        "build:css": "npm-run-all --parallel css:prod css:dev",
+        "watch-coder-scss": "nodemon -e scss -x \"npm run build:css\""
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1",
+        "npm": "latest",
+        "npm-run-all": "^4.1.5",
+        "fast-glob": "latest",
+        "fs-extra": "latest",
+        "sass": "latest",
+        "vite": "latest",
+        "vite-plugin-live-reload": "latest",
+        "vite-plugin-mkcert": "^1.16.0"
+    },
+    "dependencies": {
+        "crypto-js": "^4.1.1",
+        "dropzone": "^6.0.0-beta.2",
+        "glob": "^10.3.10",
+        "sortablejs": "^1.15.1"
+    }
+}
+
